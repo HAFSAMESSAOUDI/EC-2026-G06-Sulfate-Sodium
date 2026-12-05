@@ -1,4 +1,4 @@
-# Modèles scientifiques Python
+# Modèles scientifiques
 
 Déposer les sources, les données d'entrée et un fichier `requirements.txt` avec les versions des dépendances. Indiquer la version Python retenue et la commande de lancement réelle.
 
