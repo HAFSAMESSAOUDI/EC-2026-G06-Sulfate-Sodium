@@ -10,4 +10,4 @@ html_css_files = ['custom.css']
 html_theme_options = {'fixed_sidebar': True, 'page_width': '1160px', 'sidebar_width': '260px'}
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 nitpicky = True
-t
+todos
