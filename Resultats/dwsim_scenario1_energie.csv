@@ -1,0 +1,6 @@
+grandeur,valeur,unite
+Q_chauffage_DWSIM,2185.2718,kW
+Delta_H_courants (S1 - alimentation),2185.2718,kW
+ecart_relatif_fermeture,0.0000,%
+T_sortie_chauffeur,80.00,C
+chute_pression_chauffeur,63325,Pa

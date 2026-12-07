@@ -1,0 +1,8 @@
+grandeur,unite,DWSIM_NRTL,DWSIM_eNRTL,Python_aux_conditions_eNRTL,ecart_Python_vs_eNRTL_pct
+Température de sortie,°C,80,82.239,82.239,
+Pression de sortie,kPa,38,47,,
+Débit de vapeur,kg/s,0.855741,0.797446,0.797446,0.00
+Débit de solide (cristaux),kg/s,0,0.0580689,0.0553217,-4.73
+Fraction massique de sel dans la liqueur,-,0.662772,0.290212,0.303455,4.56
+Sel entraîné dans la vapeur,kg/s,0.00438818,0,0,
+Puissance de chauffe,kW,2185.27,2060,2064.7,0.23
