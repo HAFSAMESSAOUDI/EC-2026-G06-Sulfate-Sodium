@@ -1,0 +1,5 @@
+courant,T_K,T_C,P_Pa,debit_kg_s,debit_vapeur_kg_s,debit_liquide_kg_s,debit_solide_kg_s,w_sel_total,w_sel_dans_liquide,source
+F_alimentation,298.15,25.0,101325,1.0,0.0,1.0,0.0,0.1,0.1,capture e-NRTL
+S1,355.389,82.239,47000,1.0,0.797446,0.144485,0.058069,0.1,0.290212,capture e-NRTL
+Vapeur,355.389,82.239,47000,0.797446,0.797446,0.0,0.0,0.0,0.0,capture e-NRTL
+Liquide_cristaux,355.389,82.239,47000,0.202554,1.02554e-09,0.144485,0.058069,0.286684,0.290212,capture e-NRTL
