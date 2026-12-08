@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Na2SO4 : évaporation-cristallisation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='chart.umd.js') }}"></script>
+</head>
+<body>
+<header>
+  <h1>Évaporation-cristallisation du sulfate de sodium</h1>
+  <p>Groupe 06 · modèle Python (flash à P imposée, Pitzer) calé sur DWSIM Electrolyte NRTL</p>
+</header>
+<main>
+  <section class="panneau" id="entrees">
+    <h2>Données d'entrée</h2>
+    <form id="form">
+      <label>Scénario
+        <select name="mode" id="mode">
+          <option value="evaporation">Évaporation sous vide (thénardite)</option>
+          <option value="refroidissement">Refroidissement (mirabilite)</option>
+          <option value="multi_effets">Évaporation multi-effets (thénardite)</option>
+        </select>
+      </label>
+      <label>Solubilité
+        <select name="source">
+          <option value="enrtl">Calée sur e-NRTL (DWSIM)</option>
+          <option value="crc">Expérimentale (CRC)</option>
+        </select>
+      </label>
+      <label>Débit d'alimentation (kg/s)<input type="number" name="F" value="1" step="any" min="0.01"></label>
+      <label>Na₂SO₄ dans l'alimentation (% massique)
+        <input type="range" name="w" id="w" min="1" max="30" step="0.5" value="10"><output id="w_out">10</output></label>
+      <label>Température d'alimentation (°C)<input type="number" step="any" name="T_in" value="25" min="0" max="100"></label>
+      <label>Cp de l'alimentation (kJ/kg/K)<input type="number" name="cp" value="{{ defauts.cp }}" step="any"></label>
+      <div class="evap">
+        <label>Pression de l'évaporateur (kPa)<input type="number" name="P" value="{{ defauts.P }}" min="6" max="90" step="any"></label>
+        <label>Puissance du chauffeur (kW)<input type="number" name="Q" value="{{ defauts.Q }}" min="0" step="any"></label>
+      </div>
+      <div class="multi" hidden>
+        <label>Nombre d'effets<input type="number" name="n_effets" value="3" min="1" max="6" step="1"></label>
+        <p class="note">Pression du 1<sup>er</sup> effet = pression ci-dessus ; dernier effet à 20 kPa. L'évaporation visée est celle d'un effet simple de puissance Q.</p>
+      </div>
+      <div class="refr" hidden>
+        <label>Température finale (°C)<input type="number" step="any" name="T_final" value="5" min="0" max="30"></label>
+      </div>
+      <button type="submit">Calculer</button>
+      <button type="button" id="export" class="secondaire">Exporter en CSV</button>
+    </form>
+    <p id="erreur" role="alert"></p>
+  </section>
+
+  <section class="panneau" id="resultats">
+    <h2>Résultats</h2>
+    <div class="cartes" id="cartes"></div>
+    <table id="tableau"><thead><tr><th>Grandeur</th><th>Valeur</th><th>Unité</th></tr></thead><tbody></tbody></table>
+  </section>
+
+  <section class="panneau large">
+    <h2>Diagramme de phases</h2>
+    <canvas id="graph_phases" height="110"></canvas>
+    <p class="note">Transition mirabilite / thénardite à 32,4 °C. Le point rouge est la liqueur mère.</p>
+  </section>
+
+  <section class="panneau">
+    <h2>Optimisation</h2>
+    <label>Rendement cristallin visé (%)
+      <input type="range" id="rend" min="10" max="90" value="55"><output id="rend_out">55</output></label>
+    <canvas id="graph_opt" height="170"></canvas>
+    <p class="note" id="opt_txt"></p>
+  </section>
+
+  <section class="panneau">
+    <h2>Comparaison avec DWSIM e-NRTL</h2>
+    <table id="comp"><thead><tr><th>Grandeur</th><th>DWSIM</th><th>Python</th><th>Écart</th></tr></thead><tbody></tbody></table>
+    <p class="note">Cas de référence : 1 kg/s, 10 %, 25 °C, 47 kPa, 2060 kW.</p>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

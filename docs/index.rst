@@ -7,25 +7,26 @@ Groupe 06 — Documentation scientifique
 
 .. note::
 
-   Cette documentation constitue le rapport scientifique du projet.
-   Les pages initiales sont des consignes à développer ; elles ne décrivent
-   pas une étude déjà réalisée.
+   Cette documentation constitue le rapport scientifique du projet. Le modèle
+   Python reproduit le cas DWSIM Electrolyte NRTL : température et vapeur à
+   moins de 0,2 % sans dépendre du calage, liqueur et cristaux après calage de
+   la solubilité sur un point e-NRTL (cristaux à -4,3 % avec la solubilité du
+   CRC). Les limites sont listées en fin de :doc:`conclusion`.
 
 .. toctree::
    :maxdepth: 2
    :caption: Étude du procédé
 
-   01_contexte
-   02_procede_pfd
-   03_modelisation
-   04_dwsim
-   05_python
-   06_gui
-   07_resultats
-   08_optimisation
-   09_conclusion
-   10_references
-   11_reproductibilite
+   contexte
+   procede_thermodynamique
+   bilans
+   simulation_dwsim
+   modele_python
+   gui
+   optimisation
+   conclusion
+   references
+   reproduction
 
 `Dépôt source <https://github.com/HAFSAMESSAOUDI/EC-2026-G06-Sulfate-Sodium>`_ ·
 `Catalogue du module <https://github.com/HAFSAMESSAOUDI/Evaporation-Cristallisation-2026>`_

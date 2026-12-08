@@ -1,0 +1,14 @@
+T_C,solubilite_g_100g_eau,phase_solide,source
+0,4.76,mirabilite,Wikipedia « Sodium sulfate » (4.76 g/100 g) ; a_verifier dans le CRC (autre valeur historique 5.02)
+10,9.0,mirabilite,a_verifier (absent de la ligne CRC)
+20,19.23,mirabilite,CRC 97e ed. ref. 8 (Potter et Clynne) 16.13 % massique
+25,28.11,mirabilite,CRC 97e ed. ref. 8 (Potter et Clynne) 21.94 % massique
+30,41.28,mirabilite,CRC 97e ed. ref. 8 (Potter et Clynne) 29.22 % massique
+32.4,49.7,transition,point de transition (maximum) a verifier
+40,47.82,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 32.35 % massique
+50,46.09,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 31.55 % massique
+60,44.72,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 30.90 % massique
+70,43.66,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 30.39 % massique
+80,42.90,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 30.02 % massique
+90,42.43,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 29.79 % massique
+100,42.19,thenardite,CRC 97e ed. ref. 8 (Potter et Clynne) 29.67 % massique

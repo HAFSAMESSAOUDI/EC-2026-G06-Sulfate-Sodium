@@ -5,7 +5,7 @@
 **Étudiants :** ELBOUJ Bakr ; ELKOUAHY Hamza  
 **Encadrement et propriétaire :** [HAFSAMESSAOUDI](https://github.com/HAFSAMESSAOUDI)
 
-> Structure initiale à compléter par les étudiants. Aucun résultat scientifique ni application fonctionnelle n'est fourni par ce modèle.
+> Le modèle Python reproduit le cas DWSIM Electrolyte NRTL : température et vapeur à moins de 0,2 % sans dépendre du calage, liqueur et cristaux après calage de la solubilité sur un point e-NRTL (cristaux à -4,3 % avec la solubilité du CRC). Limites et vérifications : fin de la page *Conclusion* de la documentation.
 
 [Documentation Sphinx](https://HAFSAMESSAOUDI.github.io/EC-2026-G06-Sulfate-Sodium/) · [Catalogue du module](https://github.com/HAFSAMESSAOUDI/Evaporation-Cristallisation-2026)
 
@@ -28,11 +28,19 @@ Le lien de documentation devient accessible après activation de GitHub Pages et
 
 ## Installation et utilisation
 
-**DWSIM :** installer la version précisée dans `DWSIM/README.md`, puis ouvrir le fichier de simulation qui y sera indiqué. Documenter les composants, le modèle thermodynamique, les unités et la convergence.
+**DWSIM :** version 10.2.12.0 ; voir `DWSIM/README.md` (cas NRTL sauvegardé, cas Electrolyte NRTL lu sur capture car le fichier ne peut pas être enregistré sans licence).
 
-**Python et GUI :** les commandes exactes, les versions et les dépendances seront ajoutées par le groupe dans `Python/README.md` et `GUI/README.md`. Choix possibles pour la GUI : Streamlit, Dash ou PySide ; le choix doit être justifié et les sources doivent être déposées.
+**Python :**
 
-**Application en ligne :** non déployée initialement. Ajouter son URL si le groupe choisit un hébergement compatible. GitHub Pages héberge la documentation statique ; une GUI nécessitant un serveur Python doit être lancée localement ou hébergée séparément.
+```powershell
+pip install -r Python/requirements.txt
+python -m pytest Python/tests
+python Python/main.py
+```
+
+**GUI (Flask) :** `python GUI/app_flask.py`, puis ouvrir http://127.0.0.1:5000 (voir `GUI/README.md`).
+
+**Application en ligne :** non déployée. GitHub Pages héberge la documentation statique ; l'interface Flask se lance en local.
 
 ## Documentation Sphinx
 
