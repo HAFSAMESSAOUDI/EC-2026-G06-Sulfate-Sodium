@@ -1,0 +1,4 @@
+scenario,phase,vapeur,cristaux,liqueur_mere,w_sel_liqueur,rendement,Q_sensible,Q_vaporisation,Q_cristallisation,Q_total,Q_externe,fermeture
+1_evaporation_47kPa_thenardite,thenardite,0.79634,0.057603,0.14606,0.29028,0.57603,225.83,1834.2,0,2060,2060,0
+2_refroidissement_5C_mirabilite,mirabilite,0,0.094635,0.90537,0.064371,0.41721,-79.12,0,-23.659,-102.78,-102.78,0
+3_multi_effets_N3,thenardite,0.79634,0.05513,0.14853,0.30209,0.5513,175.39,1856,0,2031.4,813.72,-5.5511e-17
